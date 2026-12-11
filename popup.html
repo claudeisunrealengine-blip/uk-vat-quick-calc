@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>UK VAT Quick Calc</title>
+<style>body{font:14px system-ui;width:260px;margin:12px}input,select{width:100%;box-sizing:border-box;margin:4px 0 8px;padding:6px}
+output{display:block;padding:2px 0}b{font-size:16px}</style></head>
+<body>
+<label>Amount (£)<input id="amt" type="number" step="0.01" min="0" autofocus></label>
+<label>VAT rate<select id="rate"><option value="20">Standard 20%</option><option value="5">Reduced 5%</option><option value="0">Zero 0%</option></select></label>
+<output>Net (ex VAT): <b id="net">-</b></output>
+<output>VAT: <b id="vat">-</b></output>
+<output>Gross (inc VAT): <b id="gross">-</b></output>
+<label><input type="radio" name="mode" value="add" checked> Amount is net, add VAT</label>
+<label><input type="radio" name="mode" value="remove"> Amount includes VAT, remove it</label>
+<script src="popup.js"></script>
+</body></html>

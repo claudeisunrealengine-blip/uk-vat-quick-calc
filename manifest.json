@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "UK VAT Quick Calc",
+  "version": "1.0.0",
+  "description": "Add or remove 20% UK VAT in one click. Select a price on any page, open the popup, done. No tracking, no data leaves your browser.",
+  "action": { "default_popup": "popup.html", "default_title": "UK VAT Quick Calc" },
+  "permissions": ["storage"],
+  "browser_specific_settings": { "gecko": { "id": "vat-quick@ai-company.invalid", "strict_min_version": "109.0" } }
+}
